@@ -1,0 +1,28 @@
+<<<<<<< HEAD
+#manipulação dos dados
+import pandas as pd
+import numpy as np
+import missingno as msno
+
+#machine learning
+from sklearn import *
+#from sklearn.svm import LinearSVC
+
+#visualização dos dados
+import seaborn as sns
+import matplotlib.pyplot as plt
+=======
+#manipulação dos dados
+import pandas as pd
+import numpy as np
+import missingno as msno
+
+#machine learning
+from sklearn import *
+#from sklearn.svm import LinearSVC
+
+#visualização dos dados
+import seaborn as sns
+import matplotlib.pyplot as plt
+>>>>>>> c3cf0f4 (Demais arquivos do projeto)
+import plotly.express as px
